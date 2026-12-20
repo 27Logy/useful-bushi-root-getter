@@ -1,0 +1,13 @@
+12.20 17:11
+# 临时文件
+*.log
+*.tmp
+*.out
+*.swp
+*.swo
+# 系统生成
+.DS_Store
+Thumbs.db
+# 本地调试
+*.bak
+
